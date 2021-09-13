@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b8f08c9_19447210",
+        "filename": "android/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-09-13T15:29:55Z",
+      "side": 1,
+      "message": "Could you copy the comment from the CL description here? \"The static library is variant of libsqlite built without the ICU extension. The library is supposed to be used in environments where the ICU extension is not needed and the dependency to ICU (which is as large as 60+ MB) is not desirable, like microdroid\"",
+      "revId": "af7e1175e62d045b2c4d4d681e5965b652540add",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40e0a561_40be0368",
+        "filename": "dist/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-09-13T15:29:55Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "af7e1175e62d045b2c4d4d681e5965b652540add",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
