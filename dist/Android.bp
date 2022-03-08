@@ -72,16 +72,11 @@ cc_defaults {
         "-DSQLITE_PRINTF_PRECISION_LIMIT=100000000",
         "-Wno-unused-parameter",
         "-Werror",
+        "-DHAVE_POSIX_FALLOCATE=1",
 
         // Default value causes sqlite3_open_v2 to return error if DB is missing.
         "-ftrivial-auto-var-init=pattern",
     ],
-
-    target: {
-        linux_glibc: {
-            cflags: ["-DHAVE_POSIX_FALLOCATE=1"],
-        },
-    },
 }
 
 cc_defaults {
@@ -94,7 +89,7 @@ cc_defaults {
                 "-Dfdatasync=fdatasync",
                 "-DHAVE_MALLOC_H=1",
                 "-DHAVE_MALLOC_USABLE_SIZE",
-                "-DSQLITE_ENABLE_DBSTAT_VTAB",
+                "-DSQLITE_ENABLE_DBSTAT_VTAB=1",
             ],
         },
     },
@@ -118,7 +113,7 @@ cc_library {
                 "liblog",
                 "libandroidicu",
             ],
-            cflags: ["-DSQLITE_ENABLE_ICU"],
+            cflags: ["-DSQLITE_ENABLE_ICU=1"],
 
             // include android specific methods
             whole_static_libs: ["libsqlite3_android"],
