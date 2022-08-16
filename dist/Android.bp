@@ -207,3 +207,13 @@ cc_library_static {
     sdk_version: "23",
     export_include_dirs: ["."],
 }
+
+
+cc_library {
+    name: "sqlite_ext_percentile",
+    defaults: ["sqlite-minimal-defaults"],
+    srcs: [
+        "ext/misc/percentile.c",
+    ],
+    export_include_dirs: ["."],
+}
