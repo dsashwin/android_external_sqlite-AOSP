@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8469575c_3ba2e66e",
+        "filename": "dist/ext/misc/percentile.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1346941
+      },
+      "writtenOn": "2022-08-17T09:40:25Z",
+      "side": 1,
+      "message": "Shouldn\u0027t there be a proper open source license?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 2
+      },
+      "revId": "4e9c99a1b2a7b20bfab6aa202cf367eaf662bda7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
