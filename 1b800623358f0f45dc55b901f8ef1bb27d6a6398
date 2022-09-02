@@ -22,6 +22,30 @@
       },
       "revId": "1b800623358f0f45dc55b901f8ef1bb27d6a6398",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67b29ce8_7ba9ee6e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1080238
+      },
+      "writtenOn": "2022-09-02T10:38:58Z",
+      "side": 1,
+      "message": "Updated the commit messsage to remove this - see  https://screenshot.googleplex.com/AJEwycZFMQyiRzk (discussion on internal chat).",
+      "parentUuid": "56fbe378_3f1d3382",
+      "range": {
+        "startLine": 10,
+        "startChar": 2,
+        "endLine": 10,
+        "endChar": 14
+      },
+      "revId": "1b800623358f0f45dc55b901f8ef1bb27d6a6398",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
