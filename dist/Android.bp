@@ -159,6 +159,7 @@ cc_library_static {
     defaults: ["sqlite-defaults"],
     srcs: ["sqlite3.c"],
     whole_static_libs: ["libsqlite3_android_noicu"],
+    min_sdk_version: "34",
     // Not define SQLITE_ENABLE_ICU
 }
 
