@@ -82,6 +82,12 @@ cc_defaults {
             cflags: ["-DHAVE_POSIX_FALLOCATE=1"],
         },
     },
+
+    apex_available: [
+        "//apex_available:platform",
+        "//apex_available:anyapex",
+    ],
+    min_sdk_version: "33",
 }
 
 cc_defaults {
@@ -159,6 +165,7 @@ cc_library_static {
     defaults: ["sqlite-defaults"],
     srcs: ["sqlite3.c"],
     whole_static_libs: ["libsqlite3_android_noicu"],
+    min_sdk_version: "33",
     // Not define SQLITE_ENABLE_ICU
 }
 
