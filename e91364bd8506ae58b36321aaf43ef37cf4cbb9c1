@@ -34,6 +34,23 @@
       "parentUuid": "009c8087_5f6ca963",
       "revId": "e91364bd8506ae58b36321aaf43ef37cf4cbb9c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f862bc81_b2b3502f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2022-10-05T16:20:06Z",
+      "side": 1,
+      "message": "So it seems you want to use the sqlite native API in mainline modules?\n- Another way to do it is (obviously) expose the platform sqlite as an NDK API. But I don\u0027t know if it\u0027d be a good idea to to that (probably not), and even if it is, I don\u0027t know if any one has a time to do that.\n\n- What\u0027s the implication of this change? What happens if sqlite gets updated and starts using platform/NDK features that didn\u0027t exist in API 33? e.g. it seems libsqlite3_android (which i believe is what we use on the device?) uses `libandroidicu`, what\u0027s the min SDK level of this library? What if `libandroidicu` adds a new feature at some point and sqlite starts using it??",
+      "revId": "e91364bd8506ae58b36321aaf43ef37cf4cbb9c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
