@@ -87,6 +87,24 @@
       "parentUuid": "d26ab5be_b038ee51",
       "revId": "e91364bd8506ae58b36321aaf43ef37cf4cbb9c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3ecde35_b5e6cc0a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2022-10-05T17:14:08Z",
+      "side": 1,
+      "message": "`I think they\u0027ve so far planned on bundling all of SQLite into their module ` \u003c-- exactly. We had not planned on linking to the system library because we didn\u0027t want to stake reliability on the future API stability of SQLite. The answer to this question seems like an easy one to make based on priorities: is saving 1.2MiB worth risking future mainline update instability?\n\nwrt ICU, I think we should be using the noicu version anyway. I can update the patchset to only expose the noicu versions to apexes.",
+      "parentUuid": "d2f48400_c68c76c4",
+      "revId": "e91364bd8506ae58b36321aaf43ef37cf4cbb9c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
