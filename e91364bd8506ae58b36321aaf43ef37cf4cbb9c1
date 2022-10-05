@@ -16,6 +16,24 @@
       "message": "I\u0027m a little skeptical of this change. Do we really want to include sqlite inside the module? Why can\u0027t we use the one already in the platform?\n\n+omakoto too",
       "revId": "e91364bd8506ae58b36321aaf43ef37cf4cbb9c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d26ab5be_b038ee51",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2022-10-05T15:49:09Z",
+      "side": 1,
+      "message": "I looked into API stability for sqlite a bit more, and it does promise strong guarantees of binary interface stability. However, there are a couple of caveats:\n\n1. I\u0027m not certain how nicely this plays with the rust bindings. AFAICT, we should be ok bundling libsqlite3-sys in our apex, then linking to libsqlite. I\u0027d prefer a rust expert (Matt?) to weigh in on both the risks and the right way to link with a platform sqlite binary from a rust binary.\n\n2. We could roll our own wrapper around sqlite instead of using rusqlite, which is more work.",
+      "parentUuid": "009c8087_5f6ca963",
+      "revId": "e91364bd8506ae58b36321aaf43ef37cf4cbb9c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
