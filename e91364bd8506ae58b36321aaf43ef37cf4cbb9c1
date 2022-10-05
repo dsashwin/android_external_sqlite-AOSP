@@ -69,6 +69,24 @@
       "parentUuid": "f862bc81_b2b3502f",
       "revId": "e91364bd8506ae58b36321aaf43ef37cf4cbb9c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18297568_80e20ab1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1416371
+      },
+      "writtenOn": "2022-10-05T17:08:41Z",
+      "side": 1,
+      "message": "If the C library is actually *ABI* stable, then bundling `libsqlite3-sys` + `rusqlite` with the APEX and using system `sqlite` will work.\n\nThis, like in C, need *ABI* stability, not *API* stability - my understanding is that `libsqlite` offers this as well, but I just want to be clear.\n\nIf we\u0027re considering pulling in libsqlite from system by making it NDK available, other things to point out:\n* The bar for being NDK available is (normally) higher than ABI stability - see go/android-ndk-api-guidelines\n* While not likely relevant for the first use-case, this prevents us from shipping a newer `libsqlite` with our APEXes should that be necessary for older devices to get new features or bugfixes.\n* Amortizing these costs by deduplicating shared libraries released in multiple apexes in a given train would give us *nearly* the same cost savings, in a more generic way, while retaining flexibility.\n\ntl;dr:\n* If it\u0027s *ABI* stable, it\u0027s safe from a Rust PoV\n* I am skeptical of concept of making `sqlite` a NDK library to save space here.",
+      "parentUuid": "d26ab5be_b038ee51",
+      "revId": "e91364bd8506ae58b36321aaf43ef37cf4cbb9c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
