@@ -55,13 +55,10 @@ static int collate16(void *p, int n1, const void *v1, int n2, const void *v2)
 static int collate8(void *p, int n1, const void *v1, int n2, const void *v2)
 {
     UCollator *coll = (UCollator *) p;
-    UCharIterator i1, i2;
     UErrorCode status = U_ZERO_ERROR;
 
-    uiter_setUTF8(&i1, (const char *) v1, n1);
-    uiter_setUTF8(&i2, (const char *) v2, n2);
-
-    UCollationResult result = ucol_strcollIter(coll, &i1, &i2, &status);
+    UCollationResult result = ucol_strcollUTF8(coll, (const char *) v1, n1,
+                                               (const char *) v2, n2, &status);
 
     if (U_FAILURE(status)) {
 //        ALOGE("Collation iterator error: %d\n", status);
