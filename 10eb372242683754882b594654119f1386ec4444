@@ -52,6 +52,24 @@
       "parentUuid": "97ebb206_b9a2b7ee",
       "revId": "10eb372242683754882b594654119f1386ec4444",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e80fc93_3cbd32fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-05-15T15:50:23Z",
+      "side": 1,
+      "message": "This does not work:\ninclude platform/frameworks/base:/SQLITE_OWNERS.  It fails verification on upload.  I planned to commit these CLs and then immediately change the external OWNERS to use the one in frameworks/base.\n\nI can override the verification on upload if I can be sure that presubmit will catch any errors.",
+      "parentUuid": "7d7c7e10_2a371fbe",
+      "revId": "10eb372242683754882b594654119f1386ec4444",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
