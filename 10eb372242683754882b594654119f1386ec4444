@@ -88,6 +88,24 @@
       "parentUuid": "3e80fc93_3cbd32fa",
       "revId": "10eb372242683754882b594654119f1386ec4444",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af8c87fc_9d3a2027",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2023-05-15T16:02:20Z",
+      "side": 1,
+      "message": "Okay, I think then you can just remove the topic..?",
+      "parentUuid": "74529aeb_7be15974",
+      "revId": "10eb372242683754882b594654119f1386ec4444",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
