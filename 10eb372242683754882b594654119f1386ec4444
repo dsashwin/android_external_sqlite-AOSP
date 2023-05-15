@@ -70,6 +70,24 @@
       "parentUuid": "7d7c7e10_2a371fbe",
       "revId": "10eb372242683754882b594654119f1386ec4444",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74529aeb_7be15974",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-05-15T15:54:07Z",
+      "side": 1,
+      "message": "Rather than override the check, I\u0027ll update the external CLs after the frameworks/base CL goes in.  I won\u0027t submit the entire topic. That should fix the upload verification problem.",
+      "parentUuid": "3e80fc93_3cbd32fa",
+      "revId": "10eb372242683754882b594654119f1386ec4444",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
