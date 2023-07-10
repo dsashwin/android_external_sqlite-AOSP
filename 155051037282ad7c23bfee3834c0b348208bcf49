@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9985e789_e27fadab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-07-10T14:24:04Z",
+      "side": 1,
+      "message": "A \"README-upgrade.md\" will follow in a separate commit.",
+      "revId": "155051037282ad7c23bfee3834c0b348208bcf49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
