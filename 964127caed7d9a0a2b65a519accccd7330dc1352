@@ -1,0 +1,164 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fbcc18bc_70cfee10",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2023-07-25T21:19:57Z",
+      "side": 1,
+      "message": "Yay!!",
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5cc2d81d_500d6bad",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2023-07-25T21:19:57Z",
+      "side": 1,
+      "message": "Consider using `mdformat`.\n\n```\n$ pip install mdformat\n$ mdformat --wrap 80 README-upgrade.md\n```",
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d606255a_3fabd9f3",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2023-07-25T21:19:57Z",
+      "side": 1,
+      "message": "Thanks for writing this!\nI have a request - the next time that we update SQLite, can I do it? I\u0027ll try to follow your instructions and see if I manage to do this unassisted.",
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "975a1de1_e77f4cd0",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2023-07-25T21:19:57Z",
+      "side": 1,
+      "message": "```suggestion\n# Upgrading SQLite\n\nThis document lists the steps needed to upgrade the sources in this repository with the latest revision from upstream.\n\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 0
+      },
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8fe22770_6b2d15f8",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2023-07-25T21:19:57Z",
+      "side": 1,
+      "message": "Have we done this before? I looked in sqlite-support-copy and couldn\u0027t find a record of such an interaction. If there is something to link to here as an example, please add. Otherwise, consider removing this.",
+      "range": {
+        "startLine": 16,
+        "startChar": 39,
+        "endLine": 16,
+        "endChar": 97
+      },
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76404379_5f4be23e",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2023-07-25T21:19:57Z",
+      "side": 1,
+      "message": "unusual",
+      "range": {
+        "startLine": 43,
+        "startChar": 95,
+        "endLine": 43,
+        "endChar": 98
+      },
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b99d2a7_02b19156",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2023-07-25T21:19:57Z",
+      "side": 1,
+      "message": "Inspiring.",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 51,
+        "endChar": 57
+      },
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dfd8ce3f_68599cf0",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2023-07-25T21:19:57Z",
+      "side": 1,
+      "message": "I don\u0027t know if we\u0027re supposed to publish corp.google.com URLs in a public repository. Even though there is nothing confidential in this URL.\n\nConsider removing this since this line doesn\u0027t describe actionable information for a person who is just looking to upgrade external/sqlite.",
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
