@@ -52,6 +52,42 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c049b1c_10a01a9a",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-07-25T21:47:02Z",
+      "side": 1,
+      "message": "Yup!",
+      "parentUuid": "d606255a_3fabd9f3",
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "563bf1b1_17b252b3",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-07-25T21:47:02Z",
+      "side": 1,
+      "message": "Installation failed, but I used a google-mdformat emacs command, which seems to have done the same thing.",
+      "parentUuid": "5cc2d81d_500d6bad",
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "975a1de1_e77f4cd0",
@@ -65,6 +101,30 @@
       "writtenOn": "2023-07-25T21:19:57Z",
       "side": 1,
       "message": "```suggestion\n# Upgrading SQLite\n\nThis document lists the steps needed to upgrade the sources in this repository with the latest revision from upstream.\n\n```",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 0
+      },
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ac02c13_57026881",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-07-25T21:47:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "975a1de1_e77f4cd0",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -98,6 +158,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d634904b_714503ff",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-07-25T21:47:02Z",
+      "side": 1,
+      "message": "Let me remove the sentence entirely.",
+      "parentUuid": "8fe22770_6b2d15f8",
+      "range": {
+        "startLine": 16,
+        "startChar": 39,
+        "endLine": 16,
+        "endChar": 97
+      },
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "76404379_5f4be23e",
@@ -111,6 +195,30 @@
       "writtenOn": "2023-07-25T21:19:57Z",
       "side": 1,
       "message": "unusual",
+      "range": {
+        "startLine": 43,
+        "startChar": 95,
+        "endLine": 43,
+        "endChar": 98
+      },
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4638b4e5_e9ea7abd",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-07-25T21:47:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "76404379_5f4be23e",
       "range": {
         "startLine": 43,
         "startChar": 95,
@@ -157,6 +265,24 @@
       "writtenOn": "2023-07-25T21:19:57Z",
       "side": 1,
       "message": "I don\u0027t know if we\u0027re supposed to publish corp.google.com URLs in a public repository. Even though there is nothing confidential in this URL.\n\nConsider removing this since this line doesn\u0027t describe actionable information for a person who is just looking to upgrade external/sqlite.",
+      "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bebaae77_c332efe7",
+        "filename": "README-upgrade.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-07-25T21:47:02Z",
+      "side": 1,
+      "message": "Okay.  I\u0027ll remove this link and the go/ link above (which did not come through as  a link anyway).",
+      "parentUuid": "dfd8ce3f_68599cf0",
       "revId": "964127caed7d9a0a2b65a519accccd7330dc1352",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
