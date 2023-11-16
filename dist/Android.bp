@@ -204,17 +204,6 @@ cc_binary {
     },
 }
 
-// Build a minimal version of sqlite3 without any android specific
-// features against the NDK. This is used by libcore's JDBC related
-// unit tests.
-cc_library_static {
-    name: "libsqlite_static_minimal",
-    defaults: ["sqlite-minimal-defaults"],
-    srcs: ["sqlite3.c"],
-    sdk_version: "23",
-    export_include_dirs: ["."],
-}
-
 cc_library_static {
     name: "sqlite_ext_percentile",
     srcs: [
