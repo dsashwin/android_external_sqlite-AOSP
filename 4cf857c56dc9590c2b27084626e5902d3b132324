@@ -16,6 +16,24 @@
       "message": "The comment says that libsqlite_static_minimal is used for JDBC tests.  Will this break the build for those tests, or do we think those tests no longer use this target?",
       "revId": "4cf857c56dc9590c2b27084626e5902d3b132324",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20dc7371_3f4f6923",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2023-11-16T19:51:39Z",
+      "side": 1,
+      "message": "Whoops, there is another CL in this topic: aosp/2835071.",
+      "parentUuid": "d7efa0bb_24e62f3f",
+      "revId": "4cf857c56dc9590c2b27084626e5902d3b132324",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
