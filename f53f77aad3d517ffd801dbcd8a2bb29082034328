@@ -16,6 +16,23 @@
       "message": "LGTM.",
       "revId": "f53f77aad3d517ffd801dbcd8a2bb29082034328",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e15d3eeb_0b3b7795",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1670415
+      },
+      "writtenOn": "2023-11-20T03:58:47Z",
+      "side": 1,
+      "message": "@hoisie@google.com, Will some RNR changes go into the main branch?",
+      "revId": "f53f77aad3d517ffd801dbcd8a2bb29082034328",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
