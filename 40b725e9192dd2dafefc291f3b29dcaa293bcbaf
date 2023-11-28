@@ -33,6 +33,24 @@
       "message": "Just to reiterate, the `build-tools` is a custom AOSP branch. What\u0027s the general policy for CLs that break custom AOSP branches that are not present in presubmits for AOSP-main? The fix should be trivial.",
       "revId": "40b725e9192dd2dafefc291f3b29dcaa293bcbaf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "573510ac_94b39a91",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386891
+      },
+      "writtenOn": "2023-11-28T00:08:28Z",
+      "side": 1,
+      "message": "I don\u0027t know about general policy about unmonitored branch, I think it\u0027s okay to fix forward if the fix is trivial. (I am just working on another build tools, and I\u0027d like to release build tool)",
+      "parentUuid": "f5439158_f9bdb202",
+      "revId": "40b725e9192dd2dafefc291f3b29dcaa293bcbaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
