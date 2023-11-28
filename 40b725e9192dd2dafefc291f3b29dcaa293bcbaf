@@ -51,6 +51,24 @@
       "parentUuid": "f5439158_f9bdb202",
       "revId": "40b725e9192dd2dafefc291f3b29dcaa293bcbaf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b8dfe4d_0af8cda8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2023-11-28T00:22:10Z",
+      "side": 1,
+      "message": "FYI aosp/2848018 should fix this issue, will merge it as soon as presubmits pass. I am sorry for the breakage.",
+      "parentUuid": "573510ac_94b39a91",
+      "revId": "40b725e9192dd2dafefc291f3b29dcaa293bcbaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
