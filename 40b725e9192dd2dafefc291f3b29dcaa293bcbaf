@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "44c13c13_56a1c7ec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2023-11-28T00:00:27Z",
+      "side": 1,
+      "message": "I am working on a fix for the build-tools branch.",
+      "revId": "40b725e9192dd2dafefc291f3b29dcaa293bcbaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
