@@ -16,6 +16,23 @@
       "message": "Sending to the current owner, lee.",
       "revId": "df1cc969510bea2e2f8020ca5f6dc981052bfdcf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa02e0e7_1f818af2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-11-29T15:39:49Z",
+      "side": 1,
+      "message": "LGTM",
+      "revId": "df1cc969510bea2e2f8020ca5f6dc981052bfdcf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
