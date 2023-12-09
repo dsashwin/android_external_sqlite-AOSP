@@ -16,6 +16,24 @@
       "message": "The executable will grow in size.  Where is it used?  It is only host-side?",
       "revId": "a94d18bbd01546ba6b2043f7a833136d703c7766",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15ffa6ea_57b2cf99",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2023-12-09T02:49:14Z",
+      "side": 1,
+      "message": "It only affects the host build.  I\u0027ve updated the commit message to clarify.",
+      "parentUuid": "f1d3ab9f_3c8e6a92",
+      "revId": "a94d18bbd01546ba6b2043f7a833136d703c7766",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
