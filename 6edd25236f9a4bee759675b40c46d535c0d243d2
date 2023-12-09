@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2430dbbb_e6bf7f97",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2023-12-09T02:55:51Z",
+      "side": 1,
+      "message": "Just as an FYI, there is the `libsqlite_static_noicu` target that you may be able to use:\n\nhttps://cs.android.com/android/platform/superproject/main/+/main:external/sqlite/dist/Android.bp;l\u003d159",
+      "revId": "6edd25236f9a4bee759675b40c46d535c0d243d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
