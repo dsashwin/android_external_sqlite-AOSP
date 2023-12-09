@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1d3ab9f_3c8e6a92",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-12-09T01:16:00Z",
+      "side": 1,
+      "message": "The executable will grow in size.  Where is it used?  It is only host-side?",
+      "revId": "a94d18bbd01546ba6b2043f7a833136d703c7766",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
