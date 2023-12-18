@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a88ae9da_fe0df1c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2023-12-18T21:17:03Z",
+      "side": 1,
+      "message": "Just to make sure I understand: ICU is a shared library on Android but a static library on the host.  The logic for host used to have a special case for Windows but now it does not.\n\nIs that correct?",
+      "revId": "708f3ee22c9893838a4eb7a94ad2057adba733c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
