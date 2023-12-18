@@ -16,6 +16,24 @@
       "message": "Just to make sure I understand: ICU is a shared library on Android but a static library on the host.  The logic for host used to have a special case for Windows but now it does not.\n\nIs that correct?",
       "revId": "708f3ee22c9893838a4eb7a94ad2057adba733c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51f90b1d_fa3786b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2023-12-18T22:24:55Z",
+      "side": 1,
+      "message": "+Colin Cross who probably has more context on this.\n\nThe way I understand it, on Android, ICU is only available as a shared library. On host, it can either be linked as a static library or a shared library, depending on whether the ICU libraries are in static_libs or shared_libs.\n\nOn host, binary size is not as much of an issue, so it seems like a lot of binaries (e.g the sqlite3 binary) link against the static versions of ICU for convenience.\n\nHost Windows had some special case logic that did not include ICU at all because external/ICU did not have a windows build enabled. However, that changed a few years ago due to LayoutLib needing ICU for Windows. This removes the special case logic for host Windows.",
+      "parentUuid": "a88ae9da_fe0df1c8",
+      "revId": "708f3ee22c9893838a4eb7a94ad2057adba733c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
