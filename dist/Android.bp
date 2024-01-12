@@ -73,9 +73,6 @@ cc_defaults {
         "-DSQLITE_ENABLE_BYTECODE_VTAB",
         "-Wno-unused-parameter",
         "-Werror",
-
-        // Default value causes sqlite3_open_v2 to return error if DB is missing.
-        "-ftrivial-auto-var-init=pattern",
     ],
 
     target: {
@@ -119,7 +116,7 @@ cc_library {
                 "liblog",
                 "libandroidicu",
             ],
-            cflags: ["-DSQLITE_ENABLE_ICU"],
+            cflags: ["-DSQLITE_ENABLE_ICU", "-Os"],
 
             // include android specific methods
             whole_static_libs: ["libsqlite3_android"],
@@ -146,8 +143,6 @@ cc_library {
         },
     },
     export_include_dirs: ["."],
-
-    afdo: true,
 }
 
 // This static library is variant of libsqlite built without the ICU extension.
