@@ -112,6 +112,16 @@ cc_library {
 
     srcs: ["sqlite3.c"],
 
+    arch: {
+        arm: {
+            cflags: ["-mllvm", "-enable-shrink-wrap=false"],
+            ldflags: [
+                "-Wl,-mllvm",
+                "-Wl,-enable-shrink-wrap=false",
+            ],
+        },
+    },
+
     target: {
         android: {
             shared_libs: [

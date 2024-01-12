@@ -41,6 +41,12 @@ cc_library_static {
     defaults: ["libsqlite3_android_defaults"],
     vendor_available: true,
     native_bridge_supported: true,
+    arch: {
+        arm: {
+            cflags: ["-mllvm", "-enable-shrink-wrap=false"],
+        },
+    },
+
     target: {
         android: {
             cflags: [
