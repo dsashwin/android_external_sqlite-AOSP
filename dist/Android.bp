@@ -112,6 +112,15 @@ cc_library {
 
     srcs: ["sqlite3.c"],
 
+    arch: {
+        arm: {
+            cflags: ["-mllvm", "-enable-shrink-wrap=false"],
+            ldflags: [
+                "-Wl,-mllvm",
+                "-Wl,-enable-shrink-wrap=false",
+            ],
+        },
+    },
     target: {
         android: {
             shared_libs: [
@@ -146,8 +155,7 @@ cc_library {
         },
     },
     export_include_dirs: ["."],
-
-    afdo: true,
+    afdo = true,
 }
 
 // This static library is variant of libsqlite built without the ICU extension.
