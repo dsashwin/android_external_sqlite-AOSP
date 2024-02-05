@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8277bce1_2c999b9f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-02-05T19:51:30Z",
+      "side": 1,
+      "message": "We need to follow up on this by finding all build-time references to `external/sqlite/dist` and replacing them with a value derived from a build flag.",
+      "revId": "989ee92442716ea6eb798be19ff9d4e10b220771",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
