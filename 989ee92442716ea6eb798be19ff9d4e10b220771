@@ -51,6 +51,23 @@
       "parentUuid": "d274f290_858ef503",
       "revId": "989ee92442716ea6eb798be19ff9d4e10b220771",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52610b4a_e29640c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2024-02-06T01:17:55Z",
+      "side": 1,
+      "message": "LGTM.  The comment about history is not important.",
+      "revId": "989ee92442716ea6eb798be19ff9d4e10b220771",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
