@@ -33,6 +33,24 @@
       "message": "LGTM.\n\nThe compliance lint warnings may be spurious.  I have seen them on other CLs, but they went away after the commit.\n\nGerrit seems confused about file history.  It thinks that dist/orig/sqlite3.h was renamed to dist-3.42.0/sqlite3.h, and that dist/sqlite3.h was just removed, but that\u0027s because all the sqlite3.h instances are identical.  And history really doesn\u0027t matter in this project.",
       "revId": "989ee92442716ea6eb798be19ff9d4e10b220771",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "711ee3d2_5684fc23",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-02-06T01:09:07Z",
+      "side": 1,
+      "message": "Do I need to do something to resolve this?\nCould you try giving +2 and we\u0027ll see if autosubmit handles this?",
+      "parentUuid": "d274f290_858ef503",
+      "revId": "989ee92442716ea6eb798be19ff9d4e10b220771",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
