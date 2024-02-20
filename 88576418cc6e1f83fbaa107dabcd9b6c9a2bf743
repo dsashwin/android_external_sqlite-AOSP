@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e042011b_406afbc3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-02-20T19:55:17Z",
+      "side": 1,
+      "message": "+2 but could you please help me understand what `apex_available` means in this context?\nSpecifically you should know that the version of the underlying SQLite that we ship changes with platform releases. Is this ok, or could this cause problems for Mainline modules?",
+      "revId": "88576418cc6e1f83fbaa107dabcd9b6c9a2bf743",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
