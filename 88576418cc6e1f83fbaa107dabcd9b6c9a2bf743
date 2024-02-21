@@ -16,6 +16,24 @@
       "message": "+2 but could you please help me understand what `apex_available` means in this context?\nSpecifically you should know that the version of the underlying SQLite that we ship changes with platform releases. Is this ok, or could this cause problems for Mainline modules?",
       "revId": "88576418cc6e1f83fbaa107dabcd9b6c9a2bf743",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47fae704_cb556e3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1836235
+      },
+      "writtenOn": "2024-02-21T13:28:59Z",
+      "side": 1,
+      "message": "`com.android.virt` is an apex but isn\u0027t a mainline module - it will only be updated with the platform, so this shouldn\u0027t be a problem.\n\nThanks!",
+      "parentUuid": "e042011b_406afbc3",
+      "revId": "88576418cc6e1f83fbaa107dabcd9b6c9a2bf743",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
