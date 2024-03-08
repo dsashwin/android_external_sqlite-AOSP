@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92577e9c_2bd79b9f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2024-03-08T01:48:32Z",
+      "side": 1,
+      "message": "There is a request for an immediate upgrade to 3.44.2 to resolve Calendar ANRs.  I will do this before the flag-guarded sqlite code.",
+      "revId": "4095ac39e023d6b823a7c447b39f28d1609f1ebe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
