@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2082ccfe_58188c47",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010363
+      },
+      "writtenOn": "2024-03-13T14:16:22Z",
+      "side": 1,
+      "message": "Verified that revert fixes b/329018076",
+      "revId": "e7c92f4eee64551eb26c278c9e82fd2bc1659d53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
