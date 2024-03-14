@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3c41d72_e9ec3391",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1258207
+      },
+      "writtenOn": "2024-03-14T15:42:46Z",
+      "side": 1,
+      "message": "Thoughts on this reorganization of our external/sqlite repo?\n\nIs there any benefit in continuously snapping with upstream?",
+      "revId": "abef6f90fc9f327fb0f0d81f17843a73930c2b6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
