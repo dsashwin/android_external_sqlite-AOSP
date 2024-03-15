@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "504c9cf8_aad4f51a",
+        "filename": "REBUILD-ANDROID-PATCH.bash",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2024-03-15T21:16:46Z",
+      "side": 1,
+      "message": "I cloned the comment into the UPDATE-SOURCE script.  A future cleanup could move the function definitions into a shared file.",
+      "parentUuid": "a794c0c0_9353a8c0",
+      "revId": "4d150ac138e8963c1eb9825e06ad65c95fbb8a25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6a286714_60db1a83",
@@ -48,6 +66,24 @@
       "writtenOn": "2024-03-15T20:30:23Z",
       "side": 1,
       "message": "to not -\u003e do not",
+      "revId": "4d150ac138e8963c1eb9825e06ad65c95fbb8a25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30ef37a2_1265a691",
+        "filename": "UPDATE-SOURCE.bash",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2024-03-15T21:16:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6a286714_60db1a83",
       "revId": "4d150ac138e8963c1eb9825e06ad65c95fbb8a25",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
