@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0bc3d3f3_85701c3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2024-03-15T20:11:53Z",
+      "side": 1,
+      "message": "Presubmit is not complete but all builds seem to have succeeded, so it will likely pass.  I do not plan to commit until after the weekend, though.",
+      "revId": "8c24955f8300548ed635ba81044a6db2b5e06411",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
