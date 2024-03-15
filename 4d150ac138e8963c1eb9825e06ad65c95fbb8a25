@@ -16,6 +16,40 @@
       "message": "Did you miss this CL?",
       "revId": "4d150ac138e8963c1eb9825e06ad65c95fbb8a25",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a794c0c0_9353a8c0",
+        "filename": "REBUILD-ANDROID-PATCH.bash",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-03-15T20:30:23Z",
+      "side": 1,
+      "message": "Can you add a comment with some example inputs and outputs",
+      "revId": "4d150ac138e8963c1eb9825e06ad65c95fbb8a25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6a286714_60db1a83",
+        "filename": "UPDATE-SOURCE.bash",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-03-15T20:30:23Z",
+      "side": 1,
+      "message": "to not -\u003e do not",
+      "revId": "4d150ac138e8963c1eb9825e06ad65c95fbb8a25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
