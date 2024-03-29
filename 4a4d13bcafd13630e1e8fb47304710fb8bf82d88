@@ -16,6 +16,24 @@
       "message": "BloatBuster is showing a slight regression:\n```\n1.03 MiB\t1.05 MiB\t+20.00 KiB\t+1.90%\t/system/lib64/libsqlite.so\n1.01 MiB\t1.03 MiB\t+19.94 KiB\t+1.93%\t/vendor/lib64/libsqlite.so\n```\nIs this expected? From the change description I would think that you\u0027re expecting no impact on size and skipping LTO to save compilation time.\n\nWhile I have you, any other advice that you could offer?",
       "revId": "4a4d13bcafd13630e1e8fb47304710fb8bf82d88",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "981332d6_08b570ce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087625
+      },
+      "writtenOn": "2024-03-29T04:53:31Z",
+      "side": 1,
+      "message": "This is expected. Our current default, `--lto-O0` is better at reducing binary size but is missing some important optimisations. Disabling LTO skews the tradeoff towards performance.\n\nNote that we are in the process of switching the default to `--lto-O2`, that will increase the binary size of libsqlite regardless if we have this CL or not.",
+      "parentUuid": "8c8731c5_9d80f0cc",
+      "revId": "4a4d13bcafd13630e1e8fb47304710fb8bf82d88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
