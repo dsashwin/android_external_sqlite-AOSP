@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f12e3f0_102e8e03",
+        "filename": "README-upgrade.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2024-04-29T16:32:18Z",
+      "side": 1,
+      "message": "I am testing a symlink for sqlite-default.  If that works, I will update this paragraph before committing.",
+      "revId": "9919db87c57952cd2fc519b1c048d96ecd9d0921",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
