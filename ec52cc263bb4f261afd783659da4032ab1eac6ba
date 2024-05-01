@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85d98971_c0e4a9d4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1258207
+      },
+      "writtenOn": "2024-05-01T18:33:13Z",
+      "side": 1,
+      "message": "Need one more approval for the AOSP cherry-pick of ag/27165035. Thanks!",
+      "revId": "ec52cc263bb4f261afd783659da4032ab1eac6ba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
