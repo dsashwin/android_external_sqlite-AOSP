@@ -33,6 +33,23 @@
       "message": "+2ing since it\u0027s a pure cherry-pick. But this should go to @lee ...",
       "revId": "ec52cc263bb4f261afd783659da4032ab1eac6ba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff7ba871_86b92910",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2024-05-02T18:37:35Z",
+      "side": 1,
+      "message": "I am going to suggest that we use a new path, like external/androidx/sqlite.  As it stands, this change means that phone images built on the branch use the wrong release of sqlite.",
+      "revId": "ec52cc263bb4f261afd783659da4032ab1eac6ba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
