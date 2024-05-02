@@ -16,6 +16,23 @@
       "message": "Need one more approval for the AOSP cherry-pick of ag/27165035. Thanks!",
       "revId": "ec52cc263bb4f261afd783659da4032ab1eac6ba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b66779f2_ab96b3bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-05-02T16:20:59Z",
+      "side": 1,
+      "message": "+2ing since it\u0027s a pure cherry-pick. But this should go to @lee ...",
+      "revId": "ec52cc263bb4f261afd783659da4032ab1eac6ba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
