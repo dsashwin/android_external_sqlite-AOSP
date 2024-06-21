@@ -134,6 +134,10 @@ cc_defaults {
         "sqlite-defaults",
         "release_package_libsqlite3_library_defaults",
     ],
+    cflags: [
+        "-U_FORTIFY_SOURCE",
+        "-D_FORTIFY_SOURCE=2",
+    ],
 }
 
 cc_library {
@@ -141,6 +145,10 @@ cc_library {
     defaults: [
         "sqlite-defaults",
         "release_package_libsqlite3_library_defaults",
+    ],
+    cflags: [
+        "-U_FORTIFY_SOURCE",
+        "-D_FORTIFY_SOURCE=2",
     ],
     vendor_available: true,
     native_bridge_supported: true,
@@ -200,6 +208,10 @@ cc_library_static {
         "sqlite-defaults",
         "release_package_libsqlite3_library_defaults",
     ],
+    cflags: [
+        "-U_FORTIFY_SOURCE",
+        "-D_FORTIFY_SOURCE=2",
+    ],
     whole_static_libs: ["libsqlite3_android_noicu"],
     // Not define SQLITE_ENABLE_ICU
     apex_available: [
@@ -219,6 +231,10 @@ cc_library_static {
     defaults: [
         "sqlite-minimal-defaults",
         "release_package_libsqlite3_library_defaults",
+    ],
+    cflags: [
+        "-U_FORTIFY_SOURCE",
+        "-D_FORTIFY_SOURCE=2",
     ],
     sdk_version: "23",
 }
