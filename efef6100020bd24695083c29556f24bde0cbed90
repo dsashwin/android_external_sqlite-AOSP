@@ -16,6 +16,24 @@
       "message": "Hi István,\nThanks for the change.\n\nHow was this value determined? FWIW SQLite has been in Android since SDK 1, though the native lib has changed over time without any compatibility guarantees.\nIf updatable APEX libs access this native lib, does this mean that certain symbols in the native libsqlite now need to be ABI-stable over time? If so, which? How do we enforce stability?\nWhat happens when we modify libsqlite?\nWhat happens when SDK 36 rolls out? Do we bump this number? Will there be consequences?\n\nThank you.",
       "revId": "efef6100020bd24695083c29556f24bde0cbed90",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2bacd6b2_83d9d287",
+        "filename": "dist/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-12-12T00:07:33Z",
+      "side": 1,
+      "message": "Discussed, see b/381191078#comment8",
+      "parentUuid": "38cb23c7_36b96c22",
+      "revId": "efef6100020bd24695083c29556f24bde0cbed90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
