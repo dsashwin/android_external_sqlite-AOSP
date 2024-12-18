@@ -16,6 +16,23 @@
       "message": "Why doe sqlite need janitors?  Is this being applied across the board to all projects?",
       "revId": "993f7f95e1da731569e3acd6c96d123b91d3567f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "257badf4_d2dac130",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2024-12-18T21:25:42Z",
+      "side": 1,
+      "message": "Why does external/sqlite need alternate owners?  Is this change being applied across the board to all OWNERS files?",
+      "revId": "993f7f95e1da731569e3acd6c96d123b91d3567f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
