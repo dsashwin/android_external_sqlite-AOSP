@@ -33,6 +33,24 @@
       "message": "Why does external/sqlite need alternate owners?  Is this change being applied across the board to all OWNERS files?",
       "revId": "993f7f95e1da731569e3acd6c96d123b91d3567f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6a3f189d_90ee3342",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-20T17:06:08Z",
+      "side": 1,
+      "message": "yes, exactly --- it\u0027s a requirement of go/android-3p.\n\nhttps://android-review.git.corp.google.com/c/platform/system/core/+/3427972 hopefully makes that a bit less unclear for anyone who looks in the pointed-to OWNERS file. (but, yes, it would have been a better idea to have this in the auto-generated commit message for all the hundreds of changes!)",
+      "parentUuid": "257badf4_d2dac130",
+      "revId": "993f7f95e1da731569e3acd6c96d123b91d3567f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
