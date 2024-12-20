@@ -51,6 +51,24 @@
       "parentUuid": "257badf4_d2dac130",
       "revId": "993f7f95e1da731569e3acd6c96d123b91d3567f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "942ddd57_052ccad3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-20T17:10:34Z",
+      "side": 1,
+      "message": "fwiw, i do wonder if we should have some extra text in OWNERS for projects like sqlite that are a bit special (and generally well maintained --- janitors should only really ever need to be involved in a project like this for exceptional toolchain issues). but without any useful way to surface that, i\u0027m not sure it adds much value beyond the usual janitorial \"if you\u0027re not just touching a .bp/METADATA file, something\u0027s probably not right, and you should at least talk to _another_ janitor\" rule of thumb.\n\n(while i\u0027m here, the janitors would like to thank you for using TEST_MAPPING ... ideally all external projects would, but vanishingly few do :-( )",
+      "parentUuid": "6a3f189d_90ee3342",
+      "revId": "993f7f95e1da731569e3acd6c96d123b91d3567f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
