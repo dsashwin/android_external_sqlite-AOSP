@@ -82,6 +82,9 @@ cc_defaults {
         linux_glibc: {
             cflags: ["-DHAVE_POSIX_FALLOCATE=1"],
         },
+        musl: {
+            cflags: ["-DHAVE_POSIX_FALLOCATE=1"],
+        },
     },
 }
 
