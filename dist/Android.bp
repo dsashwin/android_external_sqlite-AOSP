@@ -95,6 +95,8 @@ cc_defaults {
                 "-Dfdatasync=fdatasync",
                 "-DHAVE_MALLOC_H=1",
                 "-DSQLITE_ENABLE_DBSTAT_VTAB",
+                "-mllvm",
+                "-hot-cold-split",
             ],
         },
     },
