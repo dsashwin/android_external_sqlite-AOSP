@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a54f182_5609e8b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4224146
+      },
+      "writtenOn": "2025-07-10T19:09:27Z",
+      "side": 1,
+      "message": "Marked as unresolved.",
+      "revId": "b1ee494b51c26bcf593688fe361e7cdb8d7fe7dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
